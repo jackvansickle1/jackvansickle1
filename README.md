@@ -20,11 +20,11 @@ or email [jvan8076@gmail.com](mailto:jvan8076@gmail.com) with the file type,
 approximate row count, requested cleanup, and deadline. Please do not send
 confidential files before scope and data handling are agreed in writing.
 
-## Selected public work
+## Selected work and public demos
 
-- [Spreadsheet Rescue](https://github.com/jackvansickle1/spreadsheet-rescue) —
-  tested, dependency-free CSV cleanup with dry-run, no-overwrite, and audit
-  controls.
+- [Spreadsheet Rescue](https://jackgpt.org/#/hire/spreadsheet-rescue) — a
+  private fulfillment system for paid CSV cleanup, backed by a sanitized work
+  sample and 16 tested dry-run, no-overwrite, and audit behaviors.
 - [JackGPT Market Desk](https://github.com/jackvansickle1/jackgpt-market-desk) —
   React and FastAPI market-research interface with deterministic fallback
   behavior.
